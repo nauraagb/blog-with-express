@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+    <link rel="stylesheet" href="/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount:wght@100..900&family=DM+Serif+Text:ital@0;1&family=Henny+Penny&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <div class="containerShowBlog">
+        <ul class="blogGroups">
+         
+        <% blog.forEach((isi, index) => { %>
+        <% if (isi.title && isi.content) { %>
+            <li class="blogs">
+                <!-- The blog's title -->
+                <h2 class="blogName"><%= isi.title %></h2> 
+                <p class="blogContent"><%= isi.content %></p>
+            </li>
+            <% } %>
+       <% }); %>
+    </ul>
+    </div>
+</body>
+</html>

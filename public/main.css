@@ -1,0 +1,142 @@
+body{
+    margin: 0;
+    background-color: rgb(187, 226, 247);
+}
+
+.containerIndex{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('images/foto1.jpg');
+    background-size: cover;
+}
+
+#opening{
+    color:rgb(37, 37, 103);
+    font-family: "Bitcount", system-ui;
+}
+
+.formButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.button1{
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.button1:hover{
+    background-color: navy;
+    color: white;
+    
+}
+
+#myBlog{
+    border: none;
+    width: 300px;
+    height: 50px;
+    border-radius: 20px;
+    margin: 30px;
+    cursor: pointer;
+}
+
+#myBlog:hover{
+    background-color: navy;
+    color: white;
+}
+
+.containerAddBlog{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.blogForm{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#addBlog{
+    height: 80vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.title{
+    width: 400px;
+}
+
+.content{
+    width: 400px;
+    height: 400px;
+}
+
+.formButton{
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn{
+    border: none;
+    width: 60px;
+    padding: 9px;
+    border-radius: 5px;
+    background-color: rgb(61, 61, 96);
+    color: white;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: aliceblue;
+    color: navy;
+}
+
+.containerShowBlog{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.blogs{
+    list-style-type: none;
+    background-color: beige;
+    width: fit-content;
+    height: fit-content;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 22px;
+}
+
+.blogName{
+    font-size: 30px;
+}
+
+.blogContent{
+    font-size: 15px;
+}
+
+.blogGroups{
+    gap: 25px;
+}
